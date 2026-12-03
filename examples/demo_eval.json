@@ -1,0 +1,12 @@
+[
+  {"question": "How many employees are there?",
+   "gold_sql": "SELECT COUNT(*) FROM employee"},
+  {"question": "What is the highest salary?",
+   "gold_sql": "SELECT MAX(salary) FROM employee"},
+  {"question": "How many employees are in each department? Return department name and count.",
+   "gold_sql": "SELECT d.name, COUNT(*) FROM employee e JOIN department d ON e.dept_id = d.id GROUP BY d.name"},
+  {"question": "List the names of employees in the Sales department.",
+   "gold_sql": "SELECT e.name FROM employee e JOIN department d ON e.dept_id = d.id WHERE d.name = 'Sales'"},
+  {"question": "What is the average salary in Engineering?",
+   "gold_sql": "SELECT AVG(e.salary) FROM employee e JOIN department d ON e.dept_id = d.id WHERE d.name = 'Engineering'"}
+]

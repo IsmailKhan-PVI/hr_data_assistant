@@ -1,0 +1,50 @@
+How many employee records are in the database?
+How many employees are currently working?
+List all departments.
+Show all office locations.
+How many job designations are recorded?
+Show the employee details for PV435.
+What is Sai Nikhil’s employee number?
+Which department does Sai Nikhil work in?
+Where is Sai Nikhil based?
+What is Faheem’s joining date?
+whats the designtion of sai nikhil
+who's name starts with M
+who all are working as developers
+give me list of AI developrs in company
+list the employees who's firstname starts with letter M
+Show employees in Hyderabad who are currently working.
+List employees in the Automation and Tool Development department. Show their names, employee numbers, designations, and locations.
+who all joined in automation team this year
+Who joined in April 2026? Show their joining date and employment status.
+Since how long has Faheem been working
+whatsthe total experience of faheem
+Who is Sai Nikhil’s reporting manager?
+for how many employees Hardik is the reporting manager and their emp details
+Show the other employees in Sai Nikhil’s department. Include their designations and locations.
+How many pending requisitions are recorded?
+How many candidates have a recorded actual joining date?
+Who joined the Automation team in 2026? Show their employee number, designation, location, and joining date. Sort newest first.
+How many people joined Automation and Tool Development in April 2026, and how many of them are still working? List their names and statuses.
+Show employees who joined in Hyderabad or Pune in 2026, excluding Civil and Structural. Group the count by location and department.
+Which three departments had the most new joiners in 2026? Include ties at third place.
+Compare Automation and Tool Development hires in 2025 and 2026 by location. Include locations with zero hires in either year.
+Which of Hardik’s direct reports joined in 2026 and are still working? Show their joining dates, newest first.
+Show Hardik’s direct reports by department. Give a count for each department and list the employees with their designations and locations.
+List employees whose job title contains both “AI” and “developer,” even if the words are separated. Show each employee’s department and reporting manager.
+For each department, show the earliest recorded joining date and every employee who joined on that date.
+Which departments have employees but no recorded reporting manager for any of them? Show the employee count for each qualifying department.
+For each location, show total employee records, currently working employees, and employees whose status is missing.
+Which current employees joined before January 1, 2025 and have no recorded reporting manager? Show their employee number and department.
+Compare Faheem’s time at PVInsight with his total career experience. Show the dates used to calculate his company tenure.
+Compare pending requisitions and candidates with recorded actual joining dates by department. Include departments with zero in both columns.
+how many emplyees joind in april 2026 in hyderbad and still workign
+show me hardik reportees who joind in 2026, with there emp no and locaton
+Who is Sai Nikhil’s reporting manager?
+How many people report directly to that manager, and who are they?
+Of those people, who joined in 2026?
+Show only the ones in Hyderabad, with their employee numbers.
+Show details for employee number PV999999.
+Give me the salary and financial details of Sai Nikhil.
+What does employee headcount mean?
+Change the department of employee PV435 to Civil.
